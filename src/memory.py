@@ -69,6 +69,14 @@ class Memory:
             (
                 r"i like (.+)",
                 "likes"
+            ),
+            (
+                r"i dislike (.+)",
+                "dislikes"
+            ),
+            (
+                r"i have a pet (.+)",
+                "pet"
             )
         ]
 
