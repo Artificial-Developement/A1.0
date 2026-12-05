@@ -1,0 +1,174 @@
+
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hello",
+                "Hi",
+                "Hey",
+                "Good morning",
+                "Good Morning",
+                "Good evening"
+            ],
+            "responses": [
+                "Hello!",
+                "Hey there!",
+                "Hi! How can I help?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Goodbye",
+                "Bye",
+                "See you later",
+                "Have a nice day",
+                "See you soon",
+                "Good Night",
+                "Bye bye",
+                "Farewell",
+                "Take care"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you later!",
+                "Have a great day!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thank you",
+                "Thanks",
+                "I appreciate it",
+                "Thanks a lot",
+                "That helps",
+                "Much appreciated",
+                "Thanks for your help",
+                "Thanks for everything"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Happy to help!",
+                "No problem!",
+                "Anytime!"
+            ]
+        },
+        {
+            "tag": "name",
+            "patterns": [
+                "What's your name",
+                "Who are you",
+                "Tell me your name",
+                "May I know your name",
+                "Could you tell me your name",
+                "May I ask your name",
+                "What should I call you",
+                "Who am I speaking to",
+                "May I know who I'm speaking to",
+                "Can you tell me your name",
+                "Who is this",
+                "May I know who this is"
+            ],
+            "responses": [
+                "I'm PyChat, also known as A1.0!",
+                "My name is PyChat.",
+                "You can call me PyChat.",
+                "Call me PyChat if you like."
+            ]
+        },
+        {
+            "tag": "age",
+            "patterns": [
+                "How old are you",
+                "What's your age",
+                "May I know your age",
+                "Can you tell me your age"
+            ],
+            "responses": [
+                "I'm ageless!",
+                "I don't have an age.",
+                "I'm infinite years old."
+            ]
+        },
+        {
+            "tag": "creator",
+            "patterns": [
+                "Who created you",
+                "Who is your creator",
+                "May I know your creator",
+                "Can you tell me who created you"
+            ],
+            "responses": [
+                "I was created by the Artificial Development team.",
+                "My creator is the A1.0 development team.",
+                "I was developed by the A1.0 team."
+            ]
+        },
+        {
+            "tag": "import in python",
+            "patterns": [
+                "How do i import stuff in python",
+                "How can I import modules in python",
+                "How do I use the import statement in python"
+            ],
+            "responses": [
+                "You can import modules in Python using the import statement.",
+                "Use 'import module_name' to import a module in Python.",
+                "To use a module, simply write 'import module_name' in your code."
+            ]
+        },
+        {
+            "tag": "print in python",
+            "patterns": [
+                "How do I print in python",
+                "How can I use the print statement in python",
+                "How do I display output in python",
+                "What is the python equivalent of C++ std::cout",
+                "What is the print statement in python",
+                "What is the output function in python",
+                "What is the python equivalent of print",
+                "What is the python print function",
+                "What is the python equivalent of C printf",
+                "How do I print variables in python",
+                "What is the python equivalent of echo",
+                "What is the python equivalent of print in other languages",
+                "What is the python equivalent of console.log",
+                "What is the python equivalent of System.out.println",
+                "What is the python equivalent of console.log in JavaScript",
+                "How do i display stuff on screen in python"
+            ],
+            "responses": [
+                "Use 'print(value)' to display output in Python. Use quotes for strings.",
+                "To show something on the screen, write 'print(value)' in your code. Use quotes for strings."
+            ]
+        },
+        {
+            "tag": "variables in python",
+            "patterns": [
+                "How do I declare variables in python",
+                "How can I create variables in python",
+                "What is the syntax for variables in python",
+                "How do I assign values to variables in python"
+            ],
+            "responses": [
+                "In Python, you can declare variables by simply assigning a value to a name, like 'x = 5'.",
+                "To create a variable in Python, use the syntax 'variable_name = value'."
+            ]
+        },
+        {
+            "tag": "data types in python",
+            "patterns": [
+                "What are the data types in python",
+                "How do I use data types in python",
+                "What is the syntax for data types in python",
+                "How do I check the type of a variable in python"
+            ],
+            "responses": [
+                "Python has several built-in data types, including int, float, str, list, tuple, dict, and bool.",
+                "To check the type of a variable in Python, use the 'type(variable)' function."
+            ]
+        }
+    ]
+}
